@@ -18,11 +18,16 @@ class LayoutView
     public static function menu()
     {
         echo <<<HTML
-        <nav>
-            <a href="index.php?view=home">Kezdőlap</a> |
-            <a href="index.php?view=lists">Listák</a> |
-            <a href="index.php?view=maintenance">Karbantartás</a>
-
+        <nav style="display:flex; justify-content:space-between; align-items:center;">
+            <div>
+                <a href="index.php?view=home">Kezdőlap</a> |
+                <a href="index.php?view=lists">Listák</a> |
+                <a href="index.php?view=maintenance">Karbantartás</a>
+            </div>
+            <div>
+                <a href="index.php?action=loginForm">Bejelentkezés</a> |
+                <a href="index.php?action=registerForm">Regisztráció</a>
+            </div>
         </nav>
         <hr>
         HTML;
